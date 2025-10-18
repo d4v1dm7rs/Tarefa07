@@ -1,15 +1,19 @@
+import {useState} from 'react'
+
 import './App.css'
-import Lista from './components/Lista'
+import SeuNome from './components/SeuNome'
+import Saudacao from './components/Saudacao'
 
 function App() {
 
-  const meusItens = ['React','Angular','TypeScript']
-  
+  const [nome, setNome] = useState('')
+
   return (
     <div className='App' >
-      <h1> RENDERIZAÇÃO DE LISTA </h1>
-      <Lista itens= {meusItens}/>
-      <Lista itens= {[]}/>  
+      <h1>STATE LIFT</h1>
+      <SeuNome setNome= {setNome}/>
+      <Saudacao nome={nome}/>
+      <p id='nome'>{nome}</p>
     </div>
   )
 }

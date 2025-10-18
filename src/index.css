@@ -1,13 +1,55 @@
+*{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
 body {
   padding: 50PX;
   padding-bottom: 500px;
-  background-color: #7f857f;
+  background-color: #015958;
 }
-h2{
-  color: #23160e;
+
+.App{
+  background-color: #023535;
+  margin: auto;
+  text-align: center;
+  width: 75%;
+  padding: 10px;
+  border-radius: 15px;
+}
+
+input{
+  border: none;
+  background-image: linear-gradient(70deg, #023535, #008F8C);
+  text-align: center;
+  width: 25%;
+  border-radius: 5px;
+  padding: 5px;
+  margin-bottom: 10px;
+  color: #fff;
+  font-size: 15px;
+}
+  
+input::placeholder{
+  color: #fff;
 }
 
 p{
-  background-color: #b12b2b;
-  padding: 10px;
+  font-size: 20px;
+  color: #fff;
+}
+
+h1{
+  box-shadow: inset 0 -25px 10px -10px #008F8C;
+  margin-left: 30%;
+  margin-right: 30%;
+  font-size: 40px;
+  color: #0FC2C0;
+}
+
+#nome{
+  font-size: 35px;
+  background-image: linear-gradient(to right, #0FC2C0, #fff, #0FC2C0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;  
 }
